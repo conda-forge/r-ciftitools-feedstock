@@ -3,7 +3,7 @@
 
 package:
   name: r-ciftitools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 93fd269f4038d51225e262bf2e4ae3d00909158e7cb1cb05edb0e66dc3363bfd
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
